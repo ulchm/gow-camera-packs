@@ -44,6 +44,7 @@ rest stock.
 | Circuit of the Americas | Grand Prix | `cota/gp` | GOW TV (30 cameras: 26 trackside and four gophers: in the turn 1 inside kerb at the top of the hill, in the turn 9 exit kerb, and in the turn 12 and turn 20 braking zones; no wall cam, as COTA's run-off keeps every barrier well away from the cars), GOW Low Chase, GOW Front Low, GOW Drone | 2026-11-02 |
 | Mount Panorama Circuit (Bathurst) | One layout | `bathurst` | GOW TV (32 cameras, all trackside for now, handing the car round from Hell Corner up the Mountain, over Skyline and back down Conrod), GOW Low Chase, GOW Front Low, GOW Drone | 2026-11-10 |
 | Nürburgring | Grand Prix | `nurburgring/gp` | GOW TV (26 cameras: 22 trackside and four gophers: in the YOKOHAMA-Kurve and AMG Arena kerbs, at the Goodyear-Kehre hairpin apex and in the Veedol-Schikane kerb; no wall cam), GOW Pit (three cameras: high on the pit wall at the entry, at the end of the lane looking back up it, and on the exit road), GOW Low Chase, GOW Front Low, GOW Drone | 2026-11-16 |
+| Autodromo Internazionale del Mugello | Grand Prix | `mugello/gp` | GOW TV (27 cameras: 25 trackside and two gophers, one in each kerb of the Biondetti chicane, where the cars hop the kerbs; no wall cam), GOW Pit (three cameras: high on the pit wall at the entry, at the end of the lane looking back up it, and on the exit road), GOW Low Chase, GOW Front Low, GOW Drone | 2026-11-29 |
 
 Interlagos:
 
@@ -86,6 +87,13 @@ Nürburgring:
 | ![GOW TV](previews/nurburgring/gow-tv.jpg) GOW TV | ![Gopher cam, YOKOHAMA-Kurve](previews/nurburgring/gopher-yokohama-kurve.jpg) Gopher cam in the YOKOHAMA-Kurve kerb | ![Gopher cam, AMG Arena](previews/nurburgring/gopher-amg-arena.jpg) Gopher cam in the AMG Arena exit kerb |
 | ![Gopher cam, Goodyear-Kehre](previews/nurburgring/gopher-goodyear-kehre.jpg) Gopher cam at the Goodyear-Kehre apex | ![Gopher cam, Veedol-Schikane](previews/nurburgring/gopher-veedol-schikane.jpg) Gopher cam in the Veedol-Schikane kerb | ![GOW Pit, entry](previews/nurburgring/pit-entry.jpg) GOW Pit: the pit entry, from high on the pit wall |
 | ![GOW Pit, stop](previews/nurburgring/pit-stop.jpg) GOW Pit: every stop seen from the end of the lane | | |
+
+Mugello:
+
+| | | |
+|---|---|---|
+| ![GOW TV](previews/mugello/gow-tv.jpg) GOW TV | ![Gopher cam, Biondetti 1](previews/mugello/gopher-biondetti-1.jpg) Gopher cam at the first Biondetti kerb | ![Gopher cam, Biondetti 2](previews/mugello/gopher-biondetti-2.jpg) Gopher cam in the second Biondetti kerb |
+| ![GOW Pit, entry](previews/mugello/pit-entry.jpg) GOW Pit: the pit entry, from high on the pit wall | ![GOW Pit, stop](previews/mugello/pit-stop.jpg) GOW Pit: every stop seen from the end of the lane | |
 
 ## Cars
 
@@ -133,6 +141,7 @@ Formula Lights, with every round broadcast live. We're recruiting:
 
 ## Changelog
 
+- **2026-11-29**: Mugello (Grand Prix), with a double gopher through the Biondetti chicane and a GOW Pit group.
 - **2026-11-16**: Nürburgring (Grand Prix), with the first GOW Pit group.
 - **2026-11-10**: Mount Panorama (Bathurst).
 - **2026-11-02**: Circuit of the Americas (Grand Prix).
