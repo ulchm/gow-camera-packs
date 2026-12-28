@@ -48,6 +48,7 @@ rest stock.
 | Hockenheimring Baden-Württemberg | Grand Prix | `hockenheim/gp` | GOW TV (25 cameras: 23 trackside and two gophers: in the Nordkurve inside kerb at turn 1, and in the inside apex kerb of the fast right-hander before the Sachs Kurve, where the cars cut the kerb hard; no wall cam), GOW Pit (three cameras: high on the pit wall at the entry, at the end of the lane looking back up it, and on the exit road), GOW Low Chase, GOW Front Low, GOW Drone | 2026-12-01 |
 | Circuit de Barcelona-Catalunya | Historic (circa '95) | `barcelona/historic` | GOW TV (20 cameras: 19 trackside and a gopher in the apex kerb at turn 2, where the left front wheel runs right past the lens; no wall cam), GOW Pit (three cameras: high on the pit wall at the entry, at the end of the lane looking back up it, and on the exit road; the entry camera has not yet been checked on a car driving into the pits), GOW Low Chase, GOW Front Low, GOW Drone | 2026-12-14 |
 | Autódromo Internacional do Algarve (Portimão) | Grand Prix | `algarve/gp` | GOW TV (24 cameras: 22 trackside, with low ones at the foot of the drops looking back up at the crests, and two gophers: in the turn 3 apex kerb and in the turn 6 kerb; no wall cam), GOW Pit (three cameras: high on the pit wall at the entry, at the end of the lane looking back up it, and on the exit road), GOW Low Chase, GOW Front Low, GOW Drone | 2026-12-21 |
+| Circuit des 24 Heures du Mans | Bugatti | `lemans/bugatti` | GOW TV (25 cameras: 23 trackside and two gophers: at La Chapelle and on the Blue Esses kerb; no wall cam), GOW Pit (four cameras: the way in from the pit hairpin, the first half of the lane from the pit wall, the stops seen from the end of the lane looking back up it, and the way out under the gantry; the first two have not yet been checked on a car driving into the pits), GOW Low Chase, GOW Front Low, GOW Drone | 2026-12-28 |
 
 Interlagos:
 
@@ -119,6 +120,13 @@ Algarve:
 | ![GOW TV](previews/algarve/gow-tv.jpg) GOW TV: over the crest into the last corner | ![Gopher cam, turn 3](previews/algarve/gopher-turn-3.jpg) Gopher cam in the turn 3 apex kerb | ![Gopher cam, turn 6](previews/algarve/gopher-turn-6.jpg) Gopher cam in the turn 6 kerb |
 | ![GOW Pit, entry](previews/algarve/pit-entry.jpg) GOW Pit: the pit entry, from high on the pit wall | ![GOW Pit, stop](previews/algarve/pit-stop.jpg) GOW Pit: every stop seen from the end of the lane | |
 
+Le Mans Bugatti:
+
+| | | |
+|---|---|---|
+| ![GOW TV](previews/lemans-bugatti/gow-tv.jpg) GOW TV: out of the Dunlop chicane and up to the bridge | ![Gopher cam, La Chapelle](previews/lemans-bugatti/gopher-la-chapelle.jpg) Gopher cam at La Chapelle | ![Gopher cam, Blue Esses](previews/lemans-bugatti/gopher-blue-esses.jpg) Gopher cam on the Blue Esses kerb |
+| ![GOW Pit, stop](previews/lemans-bugatti/pit-stop.jpg) GOW Pit: every stop seen from the end of the lane | ![GOW Pit, exit](previews/lemans-bugatti/pit-exit.jpg) GOW Pit: the way out under the gantry | |
+
 ## Cars
 
 | Car | Folder | What's changed |
@@ -165,6 +173,7 @@ Formula Lights, with every round broadcast live. We're recruiting:
 
 ## Changelog
 
+- **2026-12-28**: Le Mans Bugatti, with gophers at La Chapelle and the Blue Esses and a four-camera GOW Pit group.
 - **2026-12-21**: Algarve (Grand Prix), with gophers in the turn 3 and turn 6 kerbs and a GOW Pit group.
 - **2026-12-14**: Barcelona-Catalunya (Historic circa '95), with a gopher in the turn 2 apex kerb and a GOW Pit group.
 - **2026-12-01**: Hockenheim (Grand Prix), with gophers at the Nordkurve and in the kerb of the fast right before the Sachs Kurve, and a GOW Pit group.
